@@ -16,7 +16,7 @@ var rotate = function (nums, k) {
   }
   reverse(0, n - 1);
   reverse(0, k - 1);
-  reverse(n - k - 1, n - 1);
+  reverse(k, n - 1);
 
   return nums;
 };
