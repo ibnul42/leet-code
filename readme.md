@@ -645,3 +645,19 @@
 ###### Given the roots of two binary trees p and q, write a function to check if they are the same or not.
 
 ###### Two binary trees are considered the same if they are structurally identical, and the nodes have the same value.
+
+# 83. Remove Duplicates from Sorted List
+
+###### Given the head of a sorted linked list, delete all duplicates such that each element appears only once. Return the linked list sorted as well.
+
+# 22. Generate Parentheses
+
+###### Given n pairs of parentheses, write a function to generate all combinations of well-formed parentheses.
+
+# 278. First Bad Version
+
+###### You are a product manager and currently leading a team to develop a new product. Unfortunately, the latest version of your product fails the quality check. Since each version is developed based on the previous version, all the versions after a bad version are also bad.
+
+###### Suppose you have n versions [1, 2, ..., n] and you want to find out the first bad one, which causes all the following ones to be bad.
+
+###### You are given an API bool isBadVersion(version) which returns whether version is bad. Implement a function to find the first bad version. You should minimize the number of calls to the API.
